@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Float"
+  },
+  "extDescription": {
+    "message": "あらゆるウェブ動画をピクチャ・イン・ピクチャで再生。アイコンをクリックするか ⌥⇧P を押します。"
+  },
+  "actionTitle": {
+    "message": "ピクチャ・イン・ピクチャの切り替え (⌥⇧P)"
+  }
+}

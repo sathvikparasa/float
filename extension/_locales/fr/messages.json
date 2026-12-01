@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Float"
+  },
+  "extDescription": {
+    "message": "Affichez n’importe quelle vidéo web en image dans l’image. Cliquez sur l’icône ou appuyez sur ⌥⇧P."
+  },
+  "actionTitle": {
+    "message": "Activer/désactiver l’image dans l’image (⌥⇧P)"
+  }
+}

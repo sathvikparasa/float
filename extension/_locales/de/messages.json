@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Float"
+  },
+  "extDescription": {
+    "message": "Jedes Web-Video als Bild-in-Bild. Symbol klicken oder ⌥⇧P drücken."
+  },
+  "actionTitle": {
+    "message": "Bild-in-Bild umschalten (⌥⇧P)"
+  }
+}

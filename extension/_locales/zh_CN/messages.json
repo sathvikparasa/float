@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Float"
+  },
+  "extDescription": {
+    "message": "以画中画模式播放任意网页视频。点击图标或按 ⌥⇧P。"
+  },
+  "actionTitle": {
+    "message": "切换画中画 (⌥⇧P)"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Float"
+  },
+  "extDescription": {
+    "message": "모든 웹 동영상을 PIP 모드로 재생하세요. 아이콘을 클릭하거나 ⌥⇧P를 누르세요."
+  },
+  "actionTitle": {
+    "message": "PIP 모드 전환 (⌥⇧P)"
+  }
+}

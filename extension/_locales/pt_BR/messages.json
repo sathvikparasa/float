@@ -1,0 +1,11 @@
+{
+  "extName": {
+    "message": "Float"
+  },
+  "extDescription": {
+    "message": "Assista a qualquer vídeo da web em Picture-in-Picture. Clique no ícone ou pressione ⌥⇧P."
+  },
+  "actionTitle": {
+    "message": "Ativar/desativar Picture-in-Picture (⌥⇧P)"
+  }
+}
